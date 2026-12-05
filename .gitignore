@@ -1,0 +1,132 @@
+
+# =====================================
+# Python source and cache
+# =====================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+
+# =====================================
+# IDE
+# =====================================
+.vscode/
+.idea/
+
+# =====================================
+# Cache and temporary files
+# =====================================
+.cache/
+*.cache
+*.tmp
+*.temp
+.DS_Store
+.ipynb_checkpoints/
+
+# =====================================
+# Python environments
+# =====================================
+.conda/
+venv/
+env/
+.venv/
+
+# =====================================
+# Single-cell and biological data
+# =====================================
+*.h5
+*.h5ad
+*.h5mu
+*.h5Seurat
+*.loom
+*.rds
+*.Rds
+*.RData
+*.rda
+*.mtx
+*.csv.gz
+*.tsv.gz
+*.fastq
+*.fq
+*.bam
+*.sam
+*.bed
+*.bigwig
+*.bw
+
+# =====================================
+# Model weights and checkpoints
+# =====================================
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.model
+*.pkl
+*.pickle
+
+# =====================================
+# Training logs and experiment outputs
+# =====================================
+lightning_logs/
+checkpoints/
+wandb/
+tensorboard/
+runs/
+logs/
+outputs/
+results/
+
+# =====================================
+# Slurm outputs
+# =====================================
+slurm-*.out
+slurm-*.err
+
+# =====================================
+# Generated numerical results
+# =====================================
+*.npy
+*.npz
+
+# =====================================
+# R temporary files
+# =====================================
+.Rhistory
+.RData
+.Ruserdata
+
+# =====================================
+# Other temporary files
+# =====================================
+*.log
+*.out
+*.err
+
+# =====================================
+# data: only keep .py and .R files
+# =====================================
+/data/**
+
+!/data/
+!/data/**/*.py
+!/data/**/*.R
+!/data/*.py
+!/data/*.R
+
+# Slurm and terminal outputs
+slurm-*.out
+slurm-*.err
+*.out
+*.err
+
+# Images and figures
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+
+# Jupyter notebooks
+*.ipynb
+.ipynb_checkpoints/
