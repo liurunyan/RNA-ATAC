@@ -116,7 +116,6 @@ class HeteroGraphAE(nn.Module):
         # converted; cell-cell edges stay dense since they are already small
         # (bounded by the sampled mini-batch via NeighborLoader).
         # Note: PyG's sparse convention expects the *transposed* adjacency
-        # (row/col swapped relative to edge_index), hence `.flip(0)`.
         num_gene = x_dict['gene'].size(0)
         num_peak = x_dict['peak'].size(0)
         sparse_edge_index_dict = dict(data.edge_index_dict)
@@ -216,7 +215,7 @@ class GraphAE(pl.LightningModule):
     def __init__(self, in_channels, hidden_channels, latent_channels, modalities,
                  num_layers, gene_in_channels, peak_in_channels, max_edges_per_step=None):
         super().__init__()
-        self.save_hyperparameters(ignore=['modalities'])
+        self.save_hyperparameters(ignore=['modalities'])1
         self.max_edges_per_step = max_edges_per_step
 
         self.model = HeteroGraphAE(
